@@ -1,0 +1,10 @@
+# ESP-Mosaico (ESP32-S31NRV16:16 MB flash + 16 MB 封装内 PSRAM)
+# 以下芯片级参数取自 espressif/esp_boards 0.6.2 的 esp_mosaico/sdkconfig.defaults.board。
+# ⚠️ 尚未在实机上验证;第一次上板若起不来,先注释掉 PSRAM 速度/模式两行再试。
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_320=y
+CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
+CONFIG_ESPTOOLPY_FLASHFREQ_80M=y
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_200M=y
